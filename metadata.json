@@ -1,0 +1,6 @@
+{
+  "name": "GoldVest",
+  "description": "Plateforme d'investissement verticale premium avec parrainage multi-niveaux, plans VIP et transactions sécurisées.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
